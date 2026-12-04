@@ -1,16 +1,8 @@
 # Cambio detectado en fuentes oficiales
 
-Fecha: 03/12/2026 06:13 UTC
+Fecha: 04/12/2026 14:20 UTC
 
 Se han detectado modificaciones; revisa la biblioteca y actualiza las secciones afectadas:
-
-## AEPD
-
-- **RGPD (EUR-Lex)** — http://data.europa.eu/eli/reg/2016/679/oj
-
-## UE
-
-- **ENISA SBD Playbook (GitHub)** — https://github.com/enisaeu/enisa-sbd-playbook/
 
 ## Fuentes con error en esta revisión
 
