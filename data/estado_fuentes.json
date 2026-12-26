@@ -5,7 +5,7 @@
     "hash": "fee7b631a85f3308694bf607b36ffb92e13786fab55ca85d46728f998dde9825",
     "longitud": 857,
     "estado": "ok",
-    "fecha": "2026-12-25T13:01:18.465269+00:00"
+    "fecha": "2026-12-26T12:24:03.283629+00:00"
   },
   "aepd-canal": {
     "url": "https://www.aepd.es/canalprioritario",
@@ -13,7 +13,7 @@
     "hash": "d7e617fc3d6a66578ea1b526a89b011eba702e167c38e358822aa67ba5f26ff9",
     "longitud": 1799,
     "estado": "ok",
-    "fecha": "2026-12-25T13:01:21.693944+00:00"
+    "fecha": "2026-12-26T12:24:06.419559+00:00"
   },
   "lopdgdd": {
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
@@ -21,29 +21,28 @@
     "hash": "3bf1b18d4da1abc236bca4f3292680178c2d078b5637649f88170feaacbe1a51",
     "longitud": 250381,
     "estado": "ok",
-    "fecha": "2026-12-25T13:01:25.041989+00:00"
+    "fecha": "2026-12-26T12:24:10.808119+00:00"
   },
   "rgpd": {
     "url": "http://data.europa.eu/eli/reg/2016/679/oj",
     "categoria": "AEPD",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
-    "estado": "ok",
-    "fecha": "2026-12-25T13:01:29.219586+00:00"
+    "estado": "error",
+    "error": "HTTPSConnectionPool(host='eur-lex.europa.eu', port=443): Read timed out. (read timeout=90)",
+    "fecha": "2026-12-26T12:29:00.775821+00:00"
   },
   "ccn-faq": {
     "url": "https://www.ccn-cert.cni.es/es/sobre-nosotros/faq.html",
     "categoria": "CCN",
     "estado": "error",
     "error": "403 Client Error: Forbidden for url: https://www.ccn-cert.cni.es/es/sobre-nosotros/faq.html",
-    "fecha": "2026-12-25T13:01:46.610463+00:00"
+    "fecha": "2026-12-26T12:29:18.203206+00:00"
   },
   "ccn-stic-800": {
     "url": "https://www.ccn-cert.cni.es/es/series-ccn-stic/800-guia-esquema-nacional-de-seguridad.html",
     "categoria": "CCN",
     "estado": "error",
     "error": "403 Client Error: Forbidden for url: https://www.ccn-cert.cni.es/es/series-ccn-stic/800-guia-esquema-nacional-de-seguridad.html",
-    "fecha": "2026-12-25T13:02:05.600905+00:00"
+    "fecha": "2026-12-26T12:29:37.922971+00:00"
   },
   "ens": {
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7353",
@@ -51,45 +50,45 @@
     "hash": "9afe0b2c0caed1822880c0cbc8b35629812c95b4394456d61a47250ad0b3d136",
     "longitud": 3355,
     "estado": "ok",
-    "fecha": "2026-12-25T13:02:08.273768+00:00"
+    "fecha": "2026-12-26T12:29:40.826258+00:00"
   },
   "iso-27001": {
     "url": "https://www.iso.org/isoiec-27001-information-security.html",
     "categoria": "ISO",
     "estado": "error",
     "error": "403 Client Error: Forbidden for url: https://www.iso.org/isoiec-27001-information-security.html",
-    "fecha": "2026-12-25T13:02:26.203472+00:00"
+    "fecha": "2026-12-26T12:29:59.455459+00:00"
   },
   "iso-27002": {
     "url": "https://www.iso.org/standard/75652.html",
     "categoria": "ISO",
     "estado": "error",
     "error": "403 Client Error: Forbidden for url: https://www.iso.org/standard/75652.html",
-    "fecha": "2026-12-25T13:02:45.732700+00:00"
+    "fecha": "2026-12-26T12:30:17.557378+00:00"
   },
   "nis2": {
     "url": "http://data.europa.eu/eli/dir/2022/2555/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:02:49.779503+00:00"
+    "fecha": "2026-12-26T12:31:57.676117+00:00"
   },
   "nis2-ejec": {
     "url": "http://data.europa.eu/eli/reg_impl/2024/2690/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:02:52.840132+00:00"
+    "fecha": "2026-12-26T12:32:00.395810+00:00"
   },
   "cra": {
     "url": "http://data.europa.eu/eli/reg/2024/2847/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:02:56.817091+00:00"
+    "fecha": "2026-12-26T12:32:04.728558+00:00"
   },
   "cra-guia": {
     "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation",
@@ -97,7 +96,7 @@
     "hash": "8bc55ccb7cbde439aa8de12151df9450eb8de16d35ed9283dd306d5d0f3db71f",
     "longitud": 3129,
     "estado": "ok",
-    "fecha": "2026-12-25T13:02:59.758003+00:00"
+    "fecha": "2026-12-26T12:32:08.376228+00:00"
   },
   "enisa-sbd": {
     "url": "https://github.com/enisaeu/enisa-sbd-playbook/",
@@ -105,71 +104,71 @@
     "hash": "6f339008eb2cdf43ad5fea78f5514ab750ec3e0bfe96ddd0693ddf9ff9587b73",
     "longitud": 8144,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:03.900672+00:00"
+    "fecha": "2026-12-26T12:32:12.470348+00:00"
   },
   "aiact": {
     "url": "http://data.europa.eu/eli/reg/2024/1689/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:06.418881+00:00"
+    "fecha": "2026-12-26T12:32:15.787375+00:00"
   },
   "dora": {
     "url": "http://data.europa.eu/eli/reg/2022/2554/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:08.749858+00:00"
+    "fecha": "2026-12-26T12:32:19.900243+00:00"
   },
   "dora-1774": {
     "url": "http://data.europa.eu/eli/reg_del/2024/1774/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:12.042761+00:00"
+    "fecha": "2026-12-26T12:32:22.683404+00:00"
   },
   "dora-1772": {
     "url": "http://data.europa.eu/eli/reg_del/2024/1772/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:15.074789+00:00"
+    "fecha": "2026-12-26T12:32:26.588388+00:00"
   },
   "dora-301": {
     "url": "http://data.europa.eu/eli/reg_del/2025/301/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:17.288081+00:00"
+    "fecha": "2026-12-26T12:32:29.276474+00:00"
   },
   "dora-295": {
     "url": "http://data.europa.eu/eli/reg_del/2025/295/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:19.646246+00:00"
+    "fecha": "2026-12-26T12:32:32.906695+00:00"
   },
   "dora-420": {
     "url": "http://data.europa.eu/eli/reg_del/2025/420/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:23.795544+00:00"
+    "fecha": "2026-12-26T12:32:36.572139+00:00"
   },
   "dora-2956": {
     "url": "http://data.europa.eu/eli/reg_impl/2024/2956/oj",
     "categoria": "UE",
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "longitud": 0,
+    "hash": "5f7380d1482579b92ab9a9759bcc3d5296f86671597f27d1bdd7b7b757e23fbd",
+    "longitud": 231,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:26.329223+00:00"
+    "fecha": "2026-12-26T12:32:39.279383+00:00"
   },
   "tisax": {
     "url": "https://www.enx.com/handbook/tph-es.html",
@@ -177,7 +176,7 @@
     "hash": "ca33ad90603b7db923c97666024b8a7e634b5cd11abb4135ba446e90f69fa5ab",
     "longitud": 243183,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:29.942414+00:00"
+    "fecha": "2026-12-26T12:32:44.036636+00:00"
   },
   "lssi-ce": {
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758",
@@ -185,6 +184,6 @@
     "hash": "267e64fc9d391b28c842d0c47685362d083f693275f1d6932504876a0f9ee5f4",
     "longitud": 156038,
     "estado": "ok",
-    "fecha": "2026-12-25T13:03:33.365083+00:00"
+    "fecha": "2026-12-26T12:32:48.144408+00:00"
   }
 }

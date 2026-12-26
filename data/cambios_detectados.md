@@ -1,11 +1,26 @@
 # Cambio detectado en fuentes oficiales
 
-Fecha: 25/12/2026 13:03 UTC
+Fecha: 26/12/2026 12:32 UTC
 
 Se han detectado modificaciones; revisa la biblioteca y actualiza las secciones afectadas:
 
+## UE
+
+- **Directiva NIS2** — http://data.europa.eu/eli/dir/2022/2555/oj
+- **Reg. Ejec. (UE) 2024/2690** — http://data.europa.eu/eli/reg_impl/2024/2690/oj
+- **CRA Reg. (UE) 2024/2847** — http://data.europa.eu/eli/reg/2024/2847/oj
+- **AI Act Reg. (UE) 2024/1689** — http://data.europa.eu/eli/reg/2024/1689/oj
+- **DORA Reg. (UE) 2022/2554** — http://data.europa.eu/eli/reg/2022/2554/oj
+- **DORA RTS 2024/1774** — http://data.europa.eu/eli/reg_del/2024/1774/oj
+- **DORA RTS 2024/1772** — http://data.europa.eu/eli/reg_del/2024/1772/oj
+- **DORA RTS 2025/301** — http://data.europa.eu/eli/reg_del/2025/301/oj
+- **DORA RTS 2025/295** — http://data.europa.eu/eli/reg_del/2025/295/oj
+- **DORA RTS 2025/420** — http://data.europa.eu/eli/reg_del/2025/420/oj
+- **DORA ITS 2024/2956** — http://data.europa.eu/eli/reg_impl/2024/2956/oj
+
 ## Fuentes con error en esta revisión
 
+- AEPD · RGPD (EUR-Lex): `HTTPSConnectionPool(host='eur-lex.europa.eu', port=443): Read timed out. (read timeout=90)`
 - CCN · FAQ CCN-CERT: `403 Client Error: Forbidden for url: https://www.ccn-cert.cni.es/es/sobre-nosotros/faq.html`
 - CCN · Guías CCN-STIC 800 (ENS): `403 Client Error: Forbidden for url: https://www.ccn-cert.cni.es/es/series-ccn-stic/800-guia-esquema-nacional-de-segurid`
 - ISO · ISO/IEC 27001: `403 Client Error: Forbidden for url: https://www.iso.org/isoiec-27001-information-security.html`
