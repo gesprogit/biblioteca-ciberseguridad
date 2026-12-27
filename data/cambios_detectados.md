@@ -1,6 +1,6 @@
 # Cambio detectado en fuentes oficiales
 
-Fecha: 26/12/2026 12:32 UTC
+Fecha: 27/12/2026 12:41 UTC
 
 Se han detectado modificaciones; revisa la biblioteca y actualiza las secciones afectadas:
 
@@ -20,7 +20,6 @@ Se han detectado modificaciones; revisa la biblioteca y actualiza las secciones 
 
 ## Fuentes con error en esta revisión
 
-- AEPD · RGPD (EUR-Lex): `HTTPSConnectionPool(host='eur-lex.europa.eu', port=443): Read timed out. (read timeout=90)`
 - CCN · FAQ CCN-CERT: `403 Client Error: Forbidden for url: https://www.ccn-cert.cni.es/es/sobre-nosotros/faq.html`
 - CCN · Guías CCN-STIC 800 (ENS): `403 Client Error: Forbidden for url: https://www.ccn-cert.cni.es/es/series-ccn-stic/800-guia-esquema-nacional-de-segurid`
 - ISO · ISO/IEC 27001: `403 Client Error: Forbidden for url: https://www.iso.org/isoiec-27001-information-security.html`
