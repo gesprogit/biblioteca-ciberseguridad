@@ -5,7 +5,7 @@
     "hash": "fee7b631a85f3308694bf607b36ffb92e13786fab55ca85d46728f998dde9825",
     "longitud": 857,
     "estado": "ok",
-    "fecha": "2026-12-27T12:38:48.266592+00:00"
+    "fecha": "2026-12-28T15:32:38.747220+00:00"
   },
   "aepd-canal": {
     "url": "https://www.aepd.es/canalprioritario",
@@ -13,15 +13,14 @@
     "hash": "d7e617fc3d6a66578ea1b526a89b011eba702e167c38e358822aa67ba5f26ff9",
     "longitud": 1799,
     "estado": "ok",
-    "fecha": "2026-12-27T12:38:50.665486+00:00"
+    "fecha": "2026-12-28T15:32:43.055638+00:00"
   },
   "lopdgdd": {
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
     "categoria": "AEPD",
-    "hash": "3bf1b18d4da1abc236bca4f3292680178c2d078b5637649f88170feaacbe1a51",
-    "longitud": 250381,
-    "estado": "ok",
-    "fecha": "2026-12-27T12:38:54.685005+00:00"
+    "estado": "error",
+    "error": "HTTPSConnectionPool(host='www.boe.es', port=443): Max retries exceeded with url: /buscar/act.php?id=BOE-A-2018-16673 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.boe.es', port=443) at 0x7f4151a0b1d0>, 'Connection to www.boe.es timed out. (connect timeout=90)'))",
+    "fecha": "2026-12-28T15:37:31.308345+00:00"
   },
   "rgpd": {
     "url": "http://data.europa.eu/eli/reg/2016/679/oj",
@@ -29,43 +28,42 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:38:57.859863+00:00"
+    "fecha": "2026-12-28T15:37:34.319904+00:00"
   },
   "ccn-faq": {
     "url": "https://www.ccn-cert.cni.es/es/sobre-nosotros/faq.html",
     "categoria": "CCN",
     "estado": "error",
     "error": "403 Client Error: Forbidden for url: https://www.ccn-cert.cni.es/es/sobre-nosotros/faq.html",
-    "fecha": "2026-12-27T12:39:16.059298+00:00"
+    "fecha": "2026-12-28T15:37:51.714318+00:00"
   },
   "ccn-stic-800": {
     "url": "https://www.ccn-cert.cni.es/es/series-ccn-stic/800-guia-esquema-nacional-de-seguridad.html",
     "categoria": "CCN",
     "estado": "error",
     "error": "403 Client Error: Forbidden for url: https://www.ccn-cert.cni.es/es/series-ccn-stic/800-guia-esquema-nacional-de-seguridad.html",
-    "fecha": "2026-12-27T12:39:35.373048+00:00"
+    "fecha": "2026-12-28T15:38:09.342186+00:00"
   },
   "ens": {
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7353",
     "categoria": "CCN",
-    "hash": "9afe0b2c0caed1822880c0cbc8b35629812c95b4394456d61a47250ad0b3d136",
-    "longitud": 3355,
-    "estado": "ok",
-    "fecha": "2026-12-27T12:39:38.569235+00:00"
+    "estado": "error",
+    "error": "HTTPSConnectionPool(host='www.boe.es', port=443): Max retries exceeded with url: /buscar/act.php?id=BOE-A-2022-7353 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.boe.es', port=443) at 0x7f4151a09a00>, 'Connection to www.boe.es timed out. (connect timeout=90)'))",
+    "fecha": "2026-12-28T15:42:58.473377+00:00"
   },
   "iso-27001": {
     "url": "https://www.iso.org/isoiec-27001-information-security.html",
     "categoria": "ISO",
     "estado": "error",
     "error": "403 Client Error: Forbidden for url: https://www.iso.org/isoiec-27001-information-security.html",
-    "fecha": "2026-12-27T12:39:57.053323+00:00"
+    "fecha": "2026-12-28T15:43:17.239039+00:00"
   },
   "iso-27002": {
     "url": "https://www.iso.org/standard/75652.html",
     "categoria": "ISO",
     "estado": "error",
     "error": "403 Client Error: Forbidden for url: https://www.iso.org/standard/75652.html",
-    "fecha": "2026-12-27T12:40:14.705627+00:00"
+    "fecha": "2026-12-28T15:43:33.686103+00:00"
   },
   "nis2": {
     "url": "http://data.europa.eu/eli/dir/2022/2555/oj",
@@ -73,7 +71,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:18.932457+00:00"
+    "fecha": "2026-12-28T15:43:36.576208+00:00"
   },
   "nis2-ejec": {
     "url": "http://data.europa.eu/eli/reg_impl/2024/2690/oj",
@@ -81,7 +79,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:22.112670+00:00"
+    "fecha": "2026-12-28T15:43:40.448117+00:00"
   },
   "cra": {
     "url": "http://data.europa.eu/eli/reg/2024/2847/oj",
@@ -89,7 +87,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:25.720474+00:00"
+    "fecha": "2026-12-28T15:43:43.624627+00:00"
   },
   "cra-guia": {
     "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation",
@@ -97,15 +95,15 @@
     "hash": "8bc55ccb7cbde439aa8de12151df9450eb8de16d35ed9283dd306d5d0f3db71f",
     "longitud": 3129,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:29.087935+00:00"
+    "fecha": "2026-12-28T15:43:46.777052+00:00"
   },
   "enisa-sbd": {
     "url": "https://github.com/enisaeu/enisa-sbd-playbook/",
     "categoria": "UE",
-    "hash": "6f339008eb2cdf43ad5fea78f5514ab750ec3e0bfe96ddd0693ddf9ff9587b73",
+    "hash": "976de9886504f2cdc6f9823df5112104127fb3ed13a58f49295881159e268fa5",
     "longitud": 8144,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:33.222496+00:00"
+    "fecha": "2026-12-28T15:43:50.105557+00:00"
   },
   "aiact": {
     "url": "http://data.europa.eu/eli/reg/2024/1689/oj",
@@ -113,7 +111,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:36.586287+00:00"
+    "fecha": "2026-12-28T15:43:53.603571+00:00"
   },
   "dora": {
     "url": "http://data.europa.eu/eli/reg/2022/2554/oj",
@@ -121,7 +119,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:40.746498+00:00"
+    "fecha": "2026-12-28T15:43:57.626826+00:00"
   },
   "dora-1774": {
     "url": "http://data.europa.eu/eli/reg_del/2024/1774/oj",
@@ -129,7 +127,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:43.257404+00:00"
+    "fecha": "2026-12-28T15:44:01.793038+00:00"
   },
   "dora-1772": {
     "url": "http://data.europa.eu/eli/reg_del/2024/1772/oj",
@@ -137,7 +135,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:47.114152+00:00"
+    "fecha": "2026-12-28T15:44:04.757061+00:00"
   },
   "dora-301": {
     "url": "http://data.europa.eu/eli/reg_del/2025/301/oj",
@@ -145,7 +143,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:49.886949+00:00"
+    "fecha": "2026-12-28T15:44:08.216601+00:00"
   },
   "dora-295": {
     "url": "http://data.europa.eu/eli/reg_del/2025/295/oj",
@@ -153,7 +151,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:53.136933+00:00"
+    "fecha": "2026-12-28T15:44:11.125614+00:00"
   },
   "dora-420": {
     "url": "http://data.europa.eu/eli/reg_del/2025/420/oj",
@@ -161,7 +159,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:55.841821+00:00"
+    "fecha": "2026-12-28T15:44:13.936362+00:00"
   },
   "dora-2956": {
     "url": "http://data.europa.eu/eli/reg_impl/2024/2956/oj",
@@ -169,7 +167,7 @@
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "longitud": 0,
     "estado": "ok",
-    "fecha": "2026-12-27T12:40:58.688371+00:00"
+    "fecha": "2026-12-28T15:44:17.869230+00:00"
   },
   "tisax": {
     "url": "https://www.enx.com/handbook/tph-es.html",
@@ -177,14 +175,13 @@
     "hash": "ca33ad90603b7db923c97666024b8a7e634b5cd11abb4135ba446e90f69fa5ab",
     "longitud": 243183,
     "estado": "ok",
-    "fecha": "2026-12-27T12:41:03.495795+00:00"
+    "fecha": "2026-12-28T15:44:23.499778+00:00"
   },
   "lssi-ce": {
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758",
     "categoria": "UE",
-    "hash": "267e64fc9d391b28c842d0c47685362d083f693275f1d6932504876a0f9ee5f4",
-    "longitud": 156038,
-    "estado": "ok",
-    "fecha": "2026-12-27T12:41:07.925520+00:00"
+    "estado": "error",
+    "error": "HTTPSConnectionPool(host='www.boe.es', port=443): Max retries exceeded with url: /buscar/act.php?id=BOE-A-2002-13758 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.boe.es', port=443) at 0x7f41508e0320>, 'Connection to www.boe.es timed out. (connect timeout=90)'))",
+    "fecha": "2026-12-28T15:49:11.020316+00:00"
   }
 }
