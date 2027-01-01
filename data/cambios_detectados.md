@@ -1,8 +1,12 @@
 # Cambio detectado en fuentes oficiales
 
-Fecha: 31/12/2026 13:54 UTC
+Fecha: 01/01/2027 14:31 UTC
 
 Se han detectado modificaciones; revisa la biblioteca y actualiza las secciones afectadas:
+
+## AEPD
+
+- **RGPD (EUR-Lex)** — http://data.europa.eu/eli/reg/2016/679/oj
 
 ## Fuentes con error en esta revisión
 
